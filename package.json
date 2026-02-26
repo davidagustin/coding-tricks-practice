@@ -72,7 +72,7 @@
     "jest-environment-jsdom": "^30.2.0",
     "lint-staged": "^16.2.7",
     "playwright": "^1.57.0",
-    "storybook": "^10.1.11",
+    "storybook": "^10.2.13",
     "tailwindcss": "^4",
     "tsx": "^4.19.2",
     "typescript": "^5.9.3",
